@@ -123,3 +123,4 @@ Export a PDF from Capture (File > Export > PDF) for viewing, or use the free OrC
 Cadence, OrCAD, PSpice, and PCB Editor are trademarks of Cadence Design Systems, Inc. Screens, menus, and file formats may change between releases. Refer to Cadence documentation for the exact version you install.
 
 <!-- m:b45126d70c -->
+
